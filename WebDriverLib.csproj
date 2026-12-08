@@ -22,8 +22,8 @@
   </ItemGroup>
 
   <ItemGroup>
-    <PackageReference Include="Humanware.NLogger_x64" Version="2.0.0.12" Condition="'$(Platform)' == 'x64'" />
-    <PackageReference Include="Humanware.NLogger_x86" Version="2.0.0.12" Condition="'$(Platform)' == 'x86'" />
+    <PackageReference Include="Humanware.NLogger_x64" Version="3.0.0.21" Condition="'$(Platform)' == 'x64'" />
+    <PackageReference Include="Humanware.NLogger_x86" Version="3.0.0.21" Condition="'$(Platform)' == 'x86'" />
     <PackageReference Include="NuGet.Build.Tasks.Pack" Version="6.14.0">
       <PrivateAssets>all</PrivateAssets>
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
@@ -71,11 +71,6 @@
 
   <ItemGroup Condition="'$(TargetFramework)' == 'net48'">
     <Reference Include="System.Net.Http" />
-  </ItemGroup>
-    
-  <ItemGroup>
-    <None Condition="Exists('SBOM.md')" Include="SBOM.md" Pack="true" PackagePath="SBOM.md" />
-    <None Condition="Exists('THIRD-PARTY-NOTICES.txt')" Include="THIRD-PARTY-NOTICES.txt" Pack="true" PackagePath="THIRD-PARTY-NOTICES.txt" />
   </ItemGroup>
 
 </Project>
